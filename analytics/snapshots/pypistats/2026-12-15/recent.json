@@ -1,0 +1,9 @@
+{
+  "data": {
+    "last_day": 1,
+    "last_month": 90,
+    "last_week": 15
+  },
+  "package": "audiobench",
+  "type": "recent_downloads"
+}
